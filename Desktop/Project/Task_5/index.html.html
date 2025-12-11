@@ -1,0 +1,990 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CityHangAround — Discover Events & Meetups</title>
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css"
+    />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="Task_5.css">
+
+    
+  </head>
+
+  <body>
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm py-3">
+      <div class="container">
+        <!-- Logo -->
+        <a class="navbar-brand fw-bold fs-4" href="#">
+          <img src="main logo.png" alt="Logo" style="height: 45px" />
+        </a>
+
+        <!-- Mobile Toggle -->
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Navbar Items -->
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto align-items-center">
+            <!-- Dropdown -->
+            <li class="nav-item dropdown mx-2">
+              <a
+                class="btn btn-primary custom-pink dropdown-toggle"
+                href="#"
+                role="button"
+                data-bs-toggle="dropdown"
+              >
+                For Business
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item " href="#">Add Business</a></li>
+                <li>
+                  <a class="dropdown-item" href="#">List Product/Service</a>
+                </li>
+                <li><a class="dropdown-item" href="#">Get Leads</a></li>
+                <li><a class="dropdown-item" href="#">Advertisement</a></li>
+                <li><a class="dropdown-item" href="#">Influencer</a></li>
+                <li><a class="dropdown-item" href="#">Contact</a></li>
+                <li><a class="dropdown-item" href="#">Promotion</a></li>
+              </ul>
+            </li>
+
+            <!-- Signup Button -->
+            <li class="nav-item mx-2">
+              <a class="btn btn-primary custom-pink px-3" href="#">SignUp</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- SECONDARY NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark ">
+      <div class="container">
+        <!-- Mobile Toggle -->
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#secondaryNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Secondary Navbar Items -->
+        <div class="collapse navbar-collapse" id="secondaryNav">
+          <ul class="navbar-nav mx-auto">
+            <!-- City Guide -->
+            <li class="nav-item dropdown mx-3">
+              <a
+                class="nav-link  dropdown-toggle"
+                href="#"
+                data-bs-toggle="dropdown"
+              >
+                City Guide
+              </a>
+
+              <!-- Mega Menu -->
+              <div class="dropdown-menu p-3 mega-dropdown">
+                <div class="row">
+                  <!-- Column 1 -->
+                  <div class="col-md-4">
+                    <a class="dropdown-item" href="#">City Guide</a>
+                    <a class="dropdown-item" href="#">Education</a>
+                    <a class="dropdown-item" href="#">Food and Drink</a>
+                    <a class="dropdown-item" href="#">Health and Fitness</a>
+                  </div>
+
+                  <!-- Column 2 -->
+                  <div class="col-md-4">
+                    <a class="dropdown-item" href="#">Kids</a>
+                    <a class="dropdown-item" href="#">Real Estate</a>
+                    <a class="dropdown-item" href="#">Restaurant</a>
+                    <a class="dropdown-item" href="#">Services</a>
+                  </div>
+
+                  <!-- Column 3 -->
+                  <div class="col-md-4">
+                    <a class="dropdown-item" href="#">Shopping</a>
+                    <a class="dropdown-item" href="#">Sports</a>
+                    <a class="dropdown-item" href="#">Travel & Tourism</a>
+                    <a class="dropdown-item" href="#">Wedding</a>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <!-- Buy/Sell -->
+            <li class="nav-item dropdown mx-3">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                data-bs-toggle="dropdown"
+              >
+                Buy/Sell
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">Post Requirement</a></li>
+                <li><a class="dropdown-item" href="#">Add Business</a></li>
+                <li><a class="dropdown-item" href="#">Add Deals</a></li>
+              </ul>
+            </li>
+
+            <!-- Marketplace -->
+            <li class="nav-item dropdown mx-3">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                data-bs-toggle="dropdown"
+              >
+                Marketplace
+              </a>
+              <!-- Mega Menu -->
+              <div class="dropdown-menu p-3 mega-dropdown">
+                <div class="row">
+                  <!-- Column 1 -->
+                  <div class="col-md-4">
+                    <a class="dropdown-item" href="#">Natural Honey</a>
+                    <a class="dropdown-item" href="#"
+                      >Clothing And Accessories</a
+                    >
+                    <a class="dropdown-item" href="#">Honey & Gulkand</a>
+                    <a class="dropdown-item" href="#">Ayurvedic Gulkand</a>
+                  </div>
+
+                  <!-- Column 2 -->
+                  <div class="col-md-4">
+                    <a class="dropdown-item" href="#">Washing Powder</a>
+                    <a class="dropdown-item" href="#">Zumba</a>
+                    <a class="dropdown-item" href="#">Pure Ghee</a>
+                    <a class="dropdown-item" href="#">Cooking Oil</a>
+                  </div>
+
+                  <!-- Column 3 -->
+                  <div class="col-md-4">
+                    <a class="dropdown-item" href="#">Ladies Wear</a>
+                    <a class="dropdown-item" href="#">Daily Essentials</a>
+                    <a class="dropdown-item" href="#">Fashion</a>
+                    <a class="dropdown-item" href="#">Rice & Grains</a>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <!-- Community -->
+            <li class="nav-item dropdown mx-3">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                data-bs-toggle="dropdown"
+              >
+                Education
+              </a>
+              <!-- Mega Menu -->
+              <div class="dropdown-menu p-3 mega-dropdown">
+                <div class="row">
+                  <!-- Column 1 -->
+                  <div class="col-md-4">
+                    <a class="dropdown-item" href="#">Social Group</a>
+                    <a class="dropdown-item" href="#">Fashion</a>
+                    <a class="dropdown-item" href="#">Health & Wellness</a>
+                    <a class="dropdown-item" href="#">Software</a>
+                  </div>
+
+                  <!-- Column 2 -->
+                  <div class="col-md-4">
+                    <a class="dropdown-item" href="#">Positive Thoughts</a>
+                    <a class="dropdown-item" href="#">Good Health</a>
+                    <a class="dropdown-item" href="#">React</a>
+                    <a class="dropdown-item" href="#">Lough</a>
+                  </div>
+
+                  <!-- Column 3 -->
+                  <div class="col-md-4">
+                    <a class="dropdown-item" href="#">Fight</a>
+                    <a class="dropdown-item" href="#">Battle</a>
+                    <a class="dropdown-item" href="#">Game</a>
+                    <a class="dropdown-item" href="#"
+                      >Politics & Current Affairs</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <!-- Event -->
+            <li class="nav-item dropdown mx-3">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                data-bs-toggle="dropdown"
+              >
+                Event
+              </a>
+              <!-- Mega Menu -->
+              <div class="dropdown-menu p-3 mega-dropdown">
+                <div class="row">
+                  <!-- Column 1 -->
+                  <div class="col-md-4">
+                    <a class="dropdown-item" href="#">Arts & Entertainment</a>
+                    <a class="dropdown-item" href="#">Concert</a>
+                    <a class="dropdown-item" href="#">Business & Networking</a>
+                  </div>
+
+                  <!-- Column 2 -->
+                  <div class="col-md-4">
+                    <a class="dropdown-item" href="#">Fashion</a>
+                    <a class="dropdown-item" href="#">Sports</a>
+                    <a class="dropdown-item" href="#">Kids & Family</a>
+                  </div>
+
+                  <!-- Column 3 -->
+                  <div class="col-md-4">
+                    <a class="dropdown-item" href="#">Health & Wellness</a>
+                  </div>
+                </div>
+              </div>
+            </li>
+            <!--Feed -->
+            <li class="nav-item dropdown mx-3 no-arrow">
+              <a class="nav-link dropdown-toggle" href="#"> Feed </a>
+            </li>
+            <!-- Trending Video -->
+            <li class="nav-item dropdown mx-3 no-arrow">
+              <a class="nav-link dropdown-toggle" href="#"> Trending Video </a>
+            </li>
+
+            <!-- Blog -->
+            <li class="nav-item dropdown mx-3">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                data-bs-toggle="dropdown"
+              >
+                Blog
+              </a>
+              <!-- Mega Menu -->
+              <div class="dropdown-menu p-3 mega-dropdown blog-mega">
+                <div class="row">
+                  <!-- Column 1 -->
+                  <div class="col-md-4">
+                    <a class="dropdown-item" href="#">Services</a>
+                    <a class="dropdown-item" href="#">Health And Fitness</a>
+                    <a class="dropdown-item" href="#">Shopping</a>
+                    <a class="dropdown-item" href="#">Travel And Tourism</a>
+                  </div>
+
+                  <!-- Column 2 -->
+                  <div class="col-md-4">
+                    <a class="dropdown-item" href="#">Education</a>
+                    <a class="dropdown-item" href="#">Food and drink</a>
+                    <a class="dropdown-item" href="#">Online Presence</a>
+                    <a class="dropdown-item" href="#">Local SEO</a>
+                  </div>
+
+                  <!-- Column 3 -->
+                  <div class="col-md-4">
+                    <a class="dropdown-item" href="#">Bussiness</a>
+                    <a class="dropdown-item" href="#">Online Listing</a>
+                    <a class="dropdown-item" href="#">Localtrends</a>
+                    <a class="dropdown-item" href="#">AI</a>
+                  </div>
+                </div>
+              </div>
+            </li>
+            <!-- Influencer -->
+            <li class="nav-item dropdown mx-3 no-arrow">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                data-bs-toggle="dropdown"
+              >
+                Influencer
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero text-center">
+      <div class="hero-overlay text-center">
+        <div class="container">
+          <h1 class="display-4 fw-bold">
+            Discover Events & Meetups in Your City
+          </h1>
+          <p class="lead mt-3">
+            Find people, join experiences, explore your city — all in one place.
+          </p>
+
+          <!-- Search Bar -->
+          <div
+            class="input-group input-group-lg shadow-sm mt-4 mx-auto"
+            style="max-width: 600px"
+          >
+            <span class="input-group-text bg-white border-end-0">
+              <i class="bi bi-search text-muted"></i>
+            </span>
+            <input
+              type="text"
+              class="form-control border-start-0"
+              placeholder="Search events, meetups or locations..."
+            />
+            <button class="btn custom-blue px-4">Search</button>
+          </div>
+
+          <div class="mt-4">
+            <a href="#" class="btn btn-primary custom-blue btn-lg me-2 px-4"
+              >Explore Events</a
+            >
+            <a href="#" class="btn btn-outline-light btn-lg px-4">Join Now</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--  popular city-->
+    <section class="py-5 bg-light">
+  <div class="container">
+        <h3 class="text-center mb-4 fw-bold text-custom">🔥 Popular Destinations</h3>
+
+    <h2 class="text-center mb-4 fw-bold">Explore Trending Cities</h2>
+
+    <div class="row g-4 justify-content-center  ">
+
+      <!-- City 1 -->
+      <div class="col-md-3 col-sm-6 ">
+        <div class="card city-card shadow-sm btn-custom">
+          <img src="pune.jpg" class="card-img" alt="Pune">
+         
+    <span class="rating-badge position-absolute top-0 end-0 m-3 p-3 text-light">⭐ 4.8</span>
+         <div class="card-img-overlay d-flex align-items-start p-3">
+      <h5 class="card-title  bg-opacity-50 p-2 ">Pune</h5>
+      <a href="pune.html"class="btn btn-custom btn-sm position-absolute bottom-0 start-0 m-3">Explore Pune</a>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- City 2 -->
+      <div class="col-md-3 col-sm-6">
+        <div class="card city-card shadow-sm  btn-custom">
+          <img src="jaipur1.jpg" class="card-img" alt="Jaipur">
+          
+    <span class="rating-badge position-absolute top-0 end-0 m-3 p-3 text-light">⭐ 4.8</span>
+         <div class="card-img-overlay d-flex align-items-start p-3">
+      <h5 class="card-title  bg-opacity-50 p-2 ">Jaipur</h5>
+       <a href="pune.html"class="btn btn-custom btn-sm position-absolute bottom-0 start-0 m-3">Explore Jaipur</a>
+
+          </div>
+        </div>
+      </div>
+
+      
+      <!-- City 3 -->
+      <div class="col-md-3 col-sm-6">
+        <div class="card city-card shadow-sm btn-custom">
+          <img src="indore.jpg" class="card-img" alt="Indore">
+         
+    <span class="rating-badge position-absolute top-0 end-0 m-3 p-3 text-light">⭐ 4.8</span>
+         <div class="card-img-overlay d-flex align-items-start p-3">
+      <h5 class="card-title  bg-opacity-50 p-2 ">Indore</h5>
+       <a href="pune.html"class="btn btn-custom btn-sm position-absolute bottom-0 start-0 m-3">Explore Indore</a>
+
+          </div>
+        </div>
+      </div>
+      <!-- City 4 -->
+      <div class="col-md-3 col-sm-6">
+        <div class="card city-card shadow-sm btn-custom">
+          <img src="coimbatore.jpg" class="card-img" alt="Coimbatore">
+         
+    <span class="rating-badge position-absolute top-0 end-0 m-2 pt-3 text-light">⭐ 4.8</span>
+         <div class="card-img-overlay d-flex align-items-start p-2">
+      <h5 class="card-title  bg-opacity-50 p-2 ">Coimbatore</h5>
+       <a href="pune.html"class="btn btn-custom btn-sm position-absolute bottom-0 start-0 m-3">Explore Coimbatore</a>
+
+          </div>
+        </div>
+      </div>
+
+
+
+     
+
+    </div>
+
+  </div>
+</section>
+<!-- Categories   -->
+<section class="popular-categories py-5">
+  <div class="container">
+    <h2 class="text-center mb-5 fw-bold text-custom">Popular Categories</h2>
+
+    <div class="row g-4 ">
+
+      <!-- Category Card 1 -->
+      <div class="col-lg-3 col-md-4 col-sm-6  ">
+        <a href="#" class="category-link ">
+          <div class="category-card position-relative custom-card">
+            <img src="restarant.png" class="category-img" alt="Restaurants">
+            <div class="category-overlay">
+              <h5 >Restaurants</h5>
+            </div>
+          </div>
+        </a>
+      </div>
+
+      <!-- Category Card 2 -->
+      <div class="col-lg-3 col-md-4 col-sm-6">
+        <a href="#" class="category-link">
+          <div class="category-card position-relative custom-card">
+            <img src="health.png" class="category-img" alt="Health">
+            <div class="category-overlay">
+              <h5>Health</h5>
+            </div>
+          </div>
+        </a>
+      </div>
+
+      <!-- Category Card 3 -->
+      <div class="col-lg-3 col-md-4 col-sm-6">
+        <a href="#" class="category-link">
+          <div class="category-card position-relative custom-card">
+            <img src="education.png" class="category-img" alt="Education">
+            <div class="category-overlay">
+              <h5>Education</h5>
+            </div>
+          </div>
+        </a>
+      </div>
+
+      <!-- Category Card 4 -->
+      <div class="col-lg-3 col-md-4 col-sm-6">
+        <a href="#" class="category-link">
+          <div class="category-card position-relative custom-card">
+            <img src="car repair.jpg" class="category-img" alt="car repair">
+            <div class="category-overlay">
+              <h5>Car Repair</h5>
+            </div>
+          </div>
+        </a>
+      </div>
+
+    </div>
+    <div class="row g-4 pt-5">
+
+      <!-- Category Card 5 -->
+      <div class="col-lg-3 col-md-4 col-sm-6 ">
+        <a href="#" class="category-link">
+          <div class="category-card position-relative custom-card">
+            <img src="shopping.jpg" class="category-img" alt="Shopping">
+            <div class="category-overlay">
+              <h5 >Shopping</h5>
+            </div>
+          </div>
+        </a>
+      </div>
+
+      <!-- Category Card 6 -->
+      <div class="col-lg-3 col-md-4 col-sm-6">
+        <a href="#" class="category-link">
+          <div class="category-card position-relative custom-card">
+            <img src="event.jpg" class="category-img" alt="event">
+            <div class="category-overlay">
+              <h5>Event</h5>
+            </div>
+          </div>
+        </a>
+      </div>
+
+      <!-- Category Card 7 -->
+      <div class="col-lg-3 col-md-4 col-sm-6">
+        <a href="#" class="category-link">
+          <div class="category-card position-relative custom-card">
+            <img src="community.jpg" class="category-img" alt="Community">
+            <div class="category-overlay">
+              <h5>Community</h5>
+            </div>
+          </div>
+        </a>
+      </div>
+
+      <!-- Category Card 8 -->
+      <div class="col-lg-3 col-md-4 col-sm-6">
+        <a href="#" class="category-link">
+          <div class="category-card position-relative custom-card">
+            <img src="trending.png" class="category-img" alt="trending">
+            <div class="category-overlay">
+              <h5>Trending</h5>
+            </div>
+          </div>
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+    <!-- FEATURES SECTION -->
+    <section id="features" class="py-5 bg-white">
+      <div class="container text-center text-custom">
+        <h2 class="fw-bold">Why CityHangAround?</h2>
+        <p class="text-muted mb-5">
+          Explore, connect, and hang out — easily and safely.
+        </p>
+        <div class="row g-4">
+
+          <!-- card 1-->
+          <div class="col-md-3">
+  <a href="events.html" class="text-decoration-none">
+    <div class="card feature-card text-center p-4 shadow-sm">
+
+      <i class="bi bi-map feature-icon icon"></i>
+
+      <h5 class="mt-3 fw-bold text-dark">Find Events Nearby</h5>
+      
+      <p class="text-muted">Curated local events happening every week.</p>
+
+    </div>
+  </a>
+</div>
+         <!-- card 2-->
+          <div class="col-md-3">
+            <a href="events.html" class="text-decoration-none">
+            <div class="card feature-card text-center p-4 shadow-sm">
+            <i class="bi bi-people feature-icon icon"></i>
+            <h5 class="mt-3 fw-bold text-dark">Meet New People</h5>
+            <p  class="text-muted">Connect with like‑minded people in your city.</p>
+          </div>
+        </a>
+        </div>
+          <!-- card 3-->
+          <div class="col-md-3">
+             <a href="events.html" class="text-decoration-none">
+            <div class="card feature-card text-center p-4 shadow-sm">
+            <i class="bi bi-patch-check feature-icon icon"></i>
+            <h5 class="mt-3 fw-bold text-dark">Verified Hosts</h5>
+            <p class="text-muted">All events are hosted by trusted organizers.</p>
+          </div>
+        </a>
+        </div>
+        <!-- card 4-->
+
+          <div class="col-md-3">
+            <a href="events.html" class="text-decoration-none">
+            <div class="card feature-card text-center p-4 shadow-sm">
+            <i class="bi bi-stars feature-icon icon"></i>
+            <h5 class="mt-3 fw-bold text-dark">Free to Join</h5>
+            <p class="text-muted">No hidden fees — start exploring now.</p>
+          </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS SECTION -->
+    <section id="how-it-works" class="py-5">
+      <div class="container text-center ">
+        <h2 class="fw-bold text-custom">How It Works</h2>
+        <div class="row g-4 mt-4">
+          <!-- icon 1-->
+          <div class="col-md-3">
+            <i class="bi bi-person-plus fs-1 icon"></i>
+            <h5 class="fw-bold mt-3">Sign Up</h5>
+            <p>Create your profile in seconds.</p>
+          </div>
+          <!-- icon 2-->
+          <div class="col-md-3">
+            <i class="bi bi-search fs-1 icon"></i>
+            <h5 class="fw-bold mt-3">Discover</h5>
+            <p>Search and browse events around you.</p>
+          </div>
+          <!-- icon 3-->
+          <div class="col-md-3">
+            <i class="bi bi-chat-heart fs-1 icon"></i>
+            <h5 class="fw-bold mt-3">Join</h5>
+            <p>RSVP and meet like‑minded people.</p>
+          </div>
+          <!-- icon 4-->
+          <div class="col-md-3">
+            <i class="bi bi-geo-alt fs-1 icon"></i>
+            <h5 class="fw-bold mt-3">Hang Out</h5>
+            <p>Show up and enjoy the event.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section Heading for partner -->
+    <section class="trusted py-5 bg-light">
+  <div class="container text-center">
+
+   
+    <h2 class="fw-bold mb-3 text-custom">Trusted by Our Customers & Partners</h2>
+    <p class="mb-5 text-muted">We are proud to be trusted by businesses and customers across industries and regions.</p>
+
+    <!-- Partner Logos -->
+    <div class="row justify-content-center align-items-center g-4">
+
+     
+
+  <div class="col-6 col-md-2">
+    <a href="https://www.classplus.com" target="_blank" class="partner-link">
+      <img src="classplus.png" class="img-fluid partner-logo" alt="ClassPlus">
+    </a>
+  </div>
+  <div class="col-6 col-md-2">
+    <a href="https://www.classplus.com" target="_blank" class="partner-link">
+      <img src="de.jpg" class="img-fluid partner-logo" alt="de brewerz india">
+    </a>
+  </div>
+  <div class="col-6 col-md-2">
+    <a href="https://www.classplus.com" target="_blank" class="partner-link">
+      <img src="genuine hosting.jpg" class="img-fluid partner-logo" alt="genuine hosting">
+    </a>
+  </div>
+  <div class="col-6 col-md-2">
+    <a href="https://www.classplus.com" target="_blank" class="partner-link">
+      <img src="dhp.png" class="img-fluid partner-logo" alt="Dph graphics">
+    </a>
+  </div>
+  <div class="col-6 col-md-2">
+    <a href="https://www.classplus.com" target="_blank" class="partner-link">
+      <img src="dnjk.png" class="img-fluid partner-logo" alt="dnjk">
+    </a>
+  </div>
+  <div class="col-6 col-md-2">
+    <a href="https://www.classplus.com" target="_blank" class="partner-link">
+      <img src="shri export.jpg" class="img-fluid partner-logo" alt="shri export">
+    </a>
+  </div>
+
+ 
+</div>
+
+      
+
+    </div>
+  </div>
+</section>
+
+
+   
+    <!-- TESTIMONIAL SLIDER -->
+<section class="testimonial-section py-5">
+  <div class="container text-center">
+
+    <h2 class="fw-bold mb-4 text-primary-custom">What People Say</h2>
+
+    <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+
+      <div class="carousel-inner">
+
+        <!-- Review 1 -->
+        <div class="carousel-item active">
+          <div class="testimonial-card mx-auto p-4 shadow-sm">
+            <i class="fas fa-quote-left quote-icon mb-3"></i>
+            <p class="testimonial-text">“I’ve met great people and discovered fun activities every week!”</p>
+            <h6 class="mt-3 mb-0 fw-bold text-secondary-custom">Sarah, Los Angeles</h6>
+          </div>
+        </div>
+
+        <!-- Review 2 -->
+        <div class="carousel-item">
+          <div class="testimonial-card mx-auto p-4 shadow-sm">
+            <i class="fas fa-quote-left quote-icon mb-3"></i>
+            <p class="testimonial-text">“CityHangAround helped me find local events I never knew existed!”</p>
+            <h6 class="mt-3 mb-0 fw-bold text-secondary-custom">David, Chicago</h6>
+          </div>
+        </div>
+
+        <!-- Review 3 -->
+        <div class="carousel-item">
+          <div class="testimonial-card mx-auto p-4 shadow-sm">
+            <i class="fas fa-quote-left quote-icon mb-3"></i>
+            <p class="testimonial-text">“Great platform for meeting new people and exploring the city!”</p>
+            <h6 class="mt-3 mb-0 fw-bold text-secondary-custom">Anita, New York</h6>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Arrows -->
+      <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon review-arrow"></span>
+      </button>
+
+      <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon review-arrow"></span>
+      </button>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- frequently question-->
+    <section class="faq-section py-5">
+  <div class="container">
+
+    <!-- Section Heading for question -->
+    <h2 class="fw-bold text-center mb-4 text-custom">Frequently Asked Questions</h2>
+    
+    <!-- Accordion -->
+    <div class="accordion" id="faqAccordion">
+
+      <!-- FAQ Item 1 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="faqHeading1">
+          <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse1" aria-expanded="true" aria-controls="faqCollapse1">
+            What is CityHangAround?
+          </button>
+        </h2>
+        <div id="faqCollapse1" class="accordion-collapse collapse show" aria-labelledby="faqHeading1" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">
+            Cityhangaround promotes your business and product in your local area that helps you to get new customers and sales. It provides local online marketing solutions for your business at very low cost.
+          </div>
+        </div>
+      </div>
+
+      <!-- FAQ Item 2 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="faqHeading2">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse2" aria-expanded="false" aria-controls="faqCollapse2">
+            Which type of business can be listed here?
+          </button>
+        </h2>
+        <div id="faqCollapse2" class="accordion-collapse collapse" aria-labelledby="faqHeading2" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">
+           There are many types of businesses that can be listed here. Some examples include: Small businesses, Local businesses, Service businesses, Retail businesses, Online businesses, Wholesale businesses, Import/export businesses, Franchise businesses.
+          </div>
+        </div>
+      </div>
+
+      <!-- FAQ Item 3 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="faqHeading3">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse3" aria-expanded="false" aria-controls="faqCollapse3">
+            What cost do I have to pay for a listing?
+          </button>
+        </h2>
+        <div id="faqCollapse3" class="accordion-collapse collapse" aria-labelledby="faqHeading3" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">
+            There is no cost for listing your business and adding products and services. But for promotion of your business we have affordable paid plans according to the requirements of your business. You can select any paid plan according to your budget and enjoy the growth of your business.
+          </div>
+        </div>
+        </div>
+      
+       <!-- FAQ Item 4 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="faqHeading4">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse4" aria-expanded="false" aria-controls="faqCollapse4">
+            Can we add our products?
+          </button>
+        </h2>
+        <div id="faqCollapse4" class="accordion-collapse collapse" aria-labelledby="faqHeading4" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">
+Yes, you can login via your registered email id and add products, deals, and offers.          </div>
+        </div>
+      </div>
+       <!-- FAQ Item 5-->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="faqHeading5">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse5" aria-expanded="false" aria-controls="faqCollapse5">
+Can I see how many people viewed my listing?          </button>
+        </h2>
+        <div id="faqCollapse5" class="accordion-collapse collapse" aria-labelledby="faqHeading5" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">
+Yes! Go to your listing and you can see the total visitors and the daily visitors of your listing.          </div>
+        </div>
+      </div>
+       <!-- FAQ Item 6 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="faqHeading6">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse6" aria-expanded="false" aria-controls="faqCollapse6">
+          What will be the benefits of doing listing?
+          </button>
+        </h2>
+        <div id="faqCollapse6" class="accordion-collapse collapse" aria-labelledby="faqHeading6" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">
+Your business gets more visibility in your area and you may get more customers with the help of this free listing.          </div>
+        </div>
+      </div>
+       <!-- FAQ Item 7 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="faqHeading7">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse7" aria-expanded="false" aria-controls="faqCollapse7">
+What details do I have to put in the listing?          </button>
+        </h2>
+        <div id="faqCollapse7" class="accordion-collapse collapse" aria-labelledby="faqHeading7" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">
+You have to add the name of your business, contact details, address/location, and products/services/deals/offers you are providing.          </div>
+        </div>
+      </div>
+      
+
+     
+
+    
+  </div>
+</section>
+ <!-- Page Heading for contact -->
+<section class="contact-section py-5">
+  <div class="container  text-custom">
+
+   
+    <h2 class="fw-bold text-center mb-4 contact">Reach Us</h2>
+
+    <div class="row g-4">
+
+      <!-- Contact Info -->
+      <div class="col-md-5">
+        <div class="p-4 shadow-sm rounded bg-white">
+
+          <h4 class="mb-3">Contact Information</h4>
+
+          <p><strong>📍 Address:</strong><br>
+            Your Business Address Here
+          </p>
+
+          <p><strong>📞 Phone:</strong><br>
+            <a href="tel:+91XXXXXXXXXX">+91 XXXXXXXXXX</a>
+          </p>
+
+          <p><strong>📧 Email:</strong><br>
+            <a href="mailto:info@yourwebsite.com">info@yourwebsite.com</a>
+          </p>
+
+          <p><strong>⏰ Working Hours:</strong><br>
+            Mon – Sat : 10:00 AM – 7:00 PM
+          </p>
+
+          
+
+        </div>
+      </div>
+
+      
+
+      <!-- Contact Form -->
+      <div class="col-md-7">
+        <div class="p-4 shadow-sm rounded bg-white">
+
+          <h4 class="mb-3">Send Us a Message</h4>
+
+          <form>
+            <div class="mb-3">
+              <label class="form-label"> Name *</label>
+              <input type="text" class="form-control" placeholder="Enter your name" required>
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label">Email Address *</label>
+              <input type="email" class="form-control" placeholder="Enter your email" required>
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label">Phone Number</label>
+              <input type="text" class="form-control" placeholder="Enter your phone">
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label">Your Message *</label>
+              <textarea class="form-control" rows="5" placeholder="Write your message" required></textarea>
+            </div>
+
+            <button type="submit" class="btn w-100 contact ">
+              Send Message
+            </button>
+          </form>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Footer-->
+
+  <footer class="footer-section  text-white pt-5 pb-3">
+  <div class="container text-center">
+
+    <div class="row">
+
+     <!-- About -->
+      <div class="col-md-4 mb-4 text-center text-md-start">
+        <h5 class="text-orange mb-3">CityHangAround</h5>
+        <p>
+          Helping local businesses grow by promoting products and services
+          in your area at an affordable cost.
+        </p>
+      </div>
+
+    <!-- Quick Links + Social Icons -->
+   <div class="col-md-4 mb-2 d-flex justify-content-center">
+      <ul class="footer-links-horizontal list-unstyled d-flex gap-3 mb-0 flex-wrap">
+        <li><a href="#" class="footer-link">Home</a></li>
+        <li><a href="#" class="footer-link">About Us</a></li>
+        <li><a href="#" class="footer-link">Reach Us</a></li>
+        <li><a href="#" class="footer-link">FAQ</a></li>
+        <li><a href="#" class="footer-link privacy-link">Privacy Policy</a></li>
+      </ul>
+      </div>
+
+      <!-- Social Icons -->
+      <div class="col-md-4 mb-5 d-flex justify-content-center align-items-center">
+      <div class="footer-social d-flex gap-3">
+        <a href="https://facebook.com" target="_blank" class="social-link">
+          <i class="fab fa-facebook-f"></i>
+        </a>
+        <a href="https://twitter.com" target="_blank" class="social-link">
+          <i class="fab fa-twitter"></i>
+        </a>
+        <a href="https://instagram.com" target="_blank" class="social-link">
+          <i class="fab fa-instagram"></i>
+        </a>
+        <a href="https://youtube.com" target="_blank" class="social-link">
+          <i class="fab fa-youtube"></i>
+        </a>
+      </div>
+
+    </div>
+    </div>
+    </div>
+
+    <hr class="border-secondary mt-3">
+
+    <p class="mb-0 text-center">© 2025 CityHangAround. All Rights Reserved.</p>
+
+  </div>
+</footer>
+
+   
+
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
